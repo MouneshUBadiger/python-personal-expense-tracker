@@ -14,8 +14,22 @@ while True:
 
     if choice == "1":
         expense_name = input('Enter expense name: ')
-        amount = float(input('Enter amount: '))
+        expense_name = expense_name.strip()
+        if expense_name== "":
+            print('Expense name cannot be empty!')
+            continue
+        try:
+            amount = float(input('Enter amount: '))
+
+        except ValueError:
+            print('Please enter a valid number!')
+            continue
+
         category = input('enter category: ')
+        category = category.strip()
+        if category=="":
+            print('Category cannot be empty!')
+            continue
 
         expense = [expense_name, amount, category]
         expenses.append(expense)
