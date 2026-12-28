@@ -9,10 +9,10 @@ while True:
     print("1. Add Expense")
     print("2. View Expenses")
     print("3. Calculate Total")
-    print("4. Exit")
-    print("5. Search Expense")
-    print("6. Update Expense")
-    print("7. Delete Expense")
+    print("4. Search Expense")
+    print("5. Update Expense")
+    print("6. Delete Expense")
+    print("7. Exit")
 
     choice = input("Enter your choice(1-7): ")
     print('You selected option: ', choice)
@@ -44,25 +44,27 @@ while True:
         
 
     elif choice == "2":
-        print('Your expenses : ')
+        print("Your expenses:")
 
         for expense in expenses:
             print("Expense:", expense[0])
             print("Amount:", expense[1])
             print("Category:", expense[2])
-            print("----------------")
 
+            input("Press Enter to return to menu...")
+    
     elif choice == "3":
         total = 0
+
         for expense in expenses:
             total += expense[1]
-        print('Total expenses: ', total)
+
+        print("Total expenses:", total)
+        input("Press Enter to return to menu...")
+
+    
 
     elif choice == "4":
-        print("Thank you for using Personal Expense Tracker!")
-        break
-
-    elif choice == "5":
          print("1. Search by name")
          print("2. Search by amount")
          print("3. Search by category")
@@ -111,7 +113,7 @@ while True:
              if found == False:
                 print("Expense not found!")
 
-    elif choice == "6":
+    elif choice == "5":
         expense_name = input('Enter expense name to Update:')
         found = False
         for expense in expenses:
@@ -157,8 +159,30 @@ while True:
         if found==False:
             print("Expense not found!")
 
-    elif choice == '7':
-        print('Delete expense selected')
+    elif choice == "6":
+        expense_name = input("Enter expense name to delete: ")
+
+        found = False
+
+        for expense in expenses:
+            if expense[0] == expense_name:
+                
+                print("Expense found!")
+                print("Expense:", expense[0])
+                print("Amount:", expense[1])
+                print("Category:", expense[2])
+
+                found = True
+                expenses.remove(expense)
+                print("Expense deleted successfully!")
+                break
+        if found == False:
+            print("Expense not found!")
+    
+    elif choice == "7":
+        print("Thank you for using Personal Expense Tracker!")
+        break
+            
 
 
             
@@ -171,7 +195,7 @@ while True:
 
 
     else:
-        print("Invalid choice! Please select between 1 and 4.")
+        print("Invalid choice! Please select between 1 and 7.")
 
   
 
