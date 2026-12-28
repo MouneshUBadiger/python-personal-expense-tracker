@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Personal Expense Tracker</title>
+</head>
+
+<body>
+
+    <h1>Personal Expense Tracker</h1>
+
+    <p>Welcome to my expense tracker website!</p>
+    <h2>My Expenses</h2>
+    <table>
+        <tr>
+            <th>Expense</th>
+            <th>Amount</th>
+            <th>Category</th>
+        </tr>
+
+        <tr>
+            <td>Lunch</td>
+            <td>100</td>
+            <td>Food</td>
+        </tr>
+        <tr>
+            <td>Bus</td>
+            <td>40</td>
+            <td>Travel</td>
+
+        </tr>
+        <tr>
+            <td>Movie</td>
+            <td>120</td>
+            <td>Entertainment</td>
+        </tr>
+        <tr>
+            <td>Shopping</td>
+            <td>500</td>
+            <td>Shopping</td>
+        </tr>
+    </table>
+    <h2>Add New Expense</h2>
+
+    <form action="/add-expense" method="POST">
+
+        <label for="expense_name">Expense Name:</label>
+
+        <input type="text" id="expense_name" name="expense_name" placeholder="Enter expense name" required>
+        <br><br>
+
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+        <br><br>
+
+        <label for="category">Category:</label>
+        <select id="category" name="category" required>
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Education">Education</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Add Expense</button>
+
+    </form>
+
+    <ul>
+        <li>Food</li>
+        <li>Travel</li>
+        <li>Shopping</li>
+        <li>Education</li>
+    </ul>
+
+    <p>Track and manage your daily expenses</p>
+
+</body>
+
+</html>
