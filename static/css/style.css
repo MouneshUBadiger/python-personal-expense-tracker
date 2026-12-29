@@ -1,0 +1,182 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+p {
+    padding: 20px;
+    border: 2px solid darkblue;
+    text-align: center;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th {
+    background-color: darkblue;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    background-color: white;
+    line-height: 1.5;
+}
+
+input,
+select {
+    padding: 10px;
+    margin: 5px;
+    transition: border 0.3s ease;
+}
+
+input {
+    width: 250px;
+}
+
+
+button {
+    background-color: darkblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+tr:nth-child(even) td {
+    background-color: #f2f2f2;
+}
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h2 {
+    color: darkblue;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+
+select {
+    width: 270px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+tr:hover td {
+    background-color: lightblue;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+form {
+    margin: 20px auto;
+    padding: 20px;
+}
+
+label {
+    font-weight: bold;
+    color: darkblue;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    form {
+        width: 100%;
+        max-width: 100%;
+    }
+
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+tr:hover td {
+    background-color: lightblue;
+    transition: background-color 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border: 2px solid blue;
+}
+
+button:focus {
+    outline: 2px solid blue;
+    outline-offset: 3px;
+}
+
+.footer-text {
+    font-size: 14px;
+    color: gray;
+    text-align: center;
+    margin-top: 30px;
+}
+
+#main-heading {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}

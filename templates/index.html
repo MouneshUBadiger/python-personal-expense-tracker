@@ -3,79 +3,85 @@
 
 <head>
     <title>Personal Expense Tracker</title>
+    <link rel="stylesheet" href="../static/css/style.css">
 </head>
 
 <body>
 
-    <h1>Personal Expense Tracker</h1>
+    <div class="container">
 
-    <p>Welcome to my expense tracker website!</p>
-    <h2>My Expenses</h2>
-    <table>
-        <tr>
-            <th>Expense</th>
-            <th>Amount</th>
-            <th>Category</th>
-        </tr>
+        <h1 id="main-heading">Personal Expense Tracker</h1>
 
-        <tr>
-            <td>Lunch</td>
-            <td>100</td>
-            <td>Food</td>
-        </tr>
-        <tr>
-            <td>Bus</td>
-            <td>40</td>
-            <td>Travel</td>
+        <p>Welcome to my expense tracker website!</p>
+        <h2>My Expenses</h2>
 
-        </tr>
-        <tr>
-            <td>Movie</td>
-            <td>120</td>
-            <td>Entertainment</td>
-        </tr>
-        <tr>
-            <td>Shopping</td>
-            <td>500</td>
-            <td>Shopping</td>
-        </tr>
-    </table>
-    <h2>Add New Expense</h2>
+        <div class="table-container">
+            <table>
+                <tr>
+                    <th>Expense</th>
+                    <th>Amount</th>
+                    <th>Category</th>
+                </tr>
 
-    <form action="/add-expense" method="POST">
+                <tr>
+                    <td>Lunch</td>
+                    <td>100</td>
+                    <td>Food</td>
+                </tr>
+                <tr>
+                    <td>Bus</td>
+                    <td>40</td>
+                    <td>Travel</td>
 
-        <label for="expense_name">Expense Name:</label>
+                </tr>
+                <tr>
+                    <td>Movie</td>
+                    <td>120</td>
+                    <td>Entertainment</td>
+                </tr>
+                <tr>
+                    <td>Shopping</td>
+                    <td>500</td>
+                    <td>Shopping</td>
+                </tr>
+            </table>
+        </div>
+        <h2>Add New Expense</h2>
 
-        <input type="text" id="expense_name" name="expense_name" placeholder="Enter expense name" required>
-        <br><br>
+        <form action="/add-expense" method="POST">
 
-        <label for="amount">Amount:</label>
-        <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
-        <br><br>
+            <label for="expense_name">Expense Name:</label>
 
-        <label for="category">Category:</label>
-        <select id="category" name="category" required>
-            <option value="Food">Food</option>
-            <option value="Travel">Travel</option>
-            <option value="Shopping">Shopping</option>
-            <option value="Education">Education</option>
-        </select>
+            <input type="text" id="expense_name" name="expense_name" placeholder="Enter expense name" required>
+            <br><br>
 
-        <br><br>
+            <label for="amount">Amount:</label>
+            <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+            <br><br>
 
-        <button type="submit">Add Expense</button>
+            <label for="category">Category:</label>
+            <select id="category" name="category" required>
+                <option value="Food">Food</option>
+                <option value="Travel">Travel</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Education">Education</option>
+            </select>
 
-    </form>
+            <br><br>
 
-    <ul>
-        <li>Food</li>
-        <li>Travel</li>
-        <li>Shopping</li>
-        <li>Education</li>
-    </ul>
+            <button type="submit">Add Expense</button>
 
-    <p>Track and manage your daily expenses</p>
+        </form>
 
+        <ul>
+            <li>Food</li>
+            <li>Travel</li>
+            <li>Shopping</li>
+            <li>Education</li>
+        </ul>
+
+        <p class="footer-text">Track and manage your daily expenses</p>
+    </div>
 </body>
 
 </html>
