@@ -28,9 +28,7 @@ td {
     border: 1px solid black;
 }
 
-table {
-    border-collapse: collapse;
-}
+
 
 th {
     background-color: darkblue;
@@ -75,6 +73,7 @@ tr:nth-child(even) td {
 }
 
 table {
+    border-collapse: collapse;
     margin-left: auto;
     margin-right: auto;
 }
@@ -95,9 +94,7 @@ select {
     border-radius: 5px;
 }
 
-tr:hover td {
-    background-color: lightblue;
-}
+
 
 .container {
     width: 80%;
@@ -108,10 +105,7 @@ tr:hover td {
     box-shadow: 0 0 10px gray;
 }
 
-form {
-    margin: 20px auto;
-    padding: 20px;
-}
+
 
 label {
     font-weight: bold;
@@ -124,7 +118,8 @@ form {
     gap: 10px;
     width: 100%;
     max-width: 400px;
-    box-sizing: border-box;
+    margin: 20px auto;
+    padding: 20px;
 }
 
 @media (max-width: 600px) {
