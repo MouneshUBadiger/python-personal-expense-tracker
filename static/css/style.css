@@ -50,7 +50,10 @@ select {
 }
 
 input {
-    width: 250px;
+    width: 100%;
+    max-width: 300px;
+    margin: 0;
+    padding: 10px;
 }
 
 
@@ -115,11 +118,11 @@ label {
 form {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     width: 100%;
     max-width: 400px;
-    margin: 20px auto;
-    padding: 20px;
+    margin: 10px auto;
+    padding: 10px;
 }
 
 @media (max-width: 600px) {
@@ -174,4 +177,60 @@ button:focus {
 #main-heading {
     text-transform: uppercase;
     letter-spacing: 2px;
+}
+
+
+.management-links {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.management-links a {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid darkblue;
+    color: darkblue;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.management-links a:hover {
+    background-color: darkblue;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .management-links {
+        width: 100%;
+    }
+}
+
+.total-card {
+    background-color: lightblue;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 500px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.total-card h1 {
+    color: darkblue;
+    font-size: 36px;
 }

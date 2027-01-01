@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Total Expenses</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Total Expenses</h1>
+
+        {% if expenses %}
+
+        <div class="total-card">
+
+            <h2>Your Total Spending</h2>
+
+            <h1>₹{{ "%.2f"|format(total) }}</h1>
+
+            <p>Total number of expenses: {{ expenses|length }}</p>
+
+        </div>
+
+        {% else %}
+
+        <p>No expenses available to calculate the total.</p>
+
+        {% endif %}
+
+        <p><a href="/">Back to Home</a></p>
+
+    </div>
+
+</body>
+
+</html>
