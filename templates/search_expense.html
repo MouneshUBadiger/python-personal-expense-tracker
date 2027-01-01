@@ -27,6 +27,39 @@
             <button type="submit">Search Expense</button>
 
         </form>
+        {% if expenses is not none %}
+
+        {% if expenses %}
+
+        <h2>Search Results for "{{ search_name }}"</h2>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Expense Name</th>
+                <th>Amount</th>
+                <th>Category</th>
+            </tr>
+
+            {% for expense in expenses %}
+            <tr>
+                <td>{{ expense['id'] }}</td>
+                <td>{{ expense['expense_name'] }}</td>
+                <td>₹{{ "%.2f"|format(expense['amount']) }}</td>
+                <td>{{ expense['category'] }}</td>
+            </tr>
+            {% endfor %}
+
+        </table>
+
+        {% else %}
+
+        <p>No matching expenses found!</p>
+
+        {% endif %}
+
+        {% endif %}
+
         <p><a href="/">← Back to Home</a></p>
 
     </div>

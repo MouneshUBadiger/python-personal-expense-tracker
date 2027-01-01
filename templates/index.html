@@ -13,6 +13,11 @@
         <h1 id="main-heading">Personal Expense Tracker</h1>
 
         <p>Welcome to my expense tracker website!</p>
+        {% with messages = get_flashed_messages() %}
+        {% for message in messages %}
+        <p class="flash-message">{{ message }}</p>
+        {% endfor %}
+        {% endwith %}
 
         <h2>Add New Expense</h2>
 
