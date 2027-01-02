@@ -1,8 +1,14 @@
 from flask import Flask, render_template, request, redirect, flash
 import sqlite3
 
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
 app = Flask(__name__)
-app.secret_key = "expense_tracker_secret"
+app.secret_key = os.getenv("SECRET_KEY")
+
 def get_db_connection():
     conn = sqlite3.connect("expenses.db")
     conn.row_factory = sqlite3.Row
@@ -103,7 +109,11 @@ def total_expenses():
 @app.route("/search-expense", methods=["GET", "POST"])
 def search_expense():
     if request.method == "POST":
-        search_name = request.form["search_name"]
+        search_name = request.form["search_name"].strip()
+        if not search_name:
+            flash("Please enter an expense name to search!")
+            return redirect("/search-expense")
+
 
         conn = get_db_connection()
 
